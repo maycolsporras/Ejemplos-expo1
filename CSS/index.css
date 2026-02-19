@@ -1,0 +1,53 @@
+body,
+html {
+    height: 100%;
+    background-color: #f4f7f6;
+}
+
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.preview-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 90%;
+}
+.red {
+    background-color: rgb(224, 152, 152);
+}
+
+.blue {
+    background-color: rgb(136, 136, 228);
+}
+
+.green {
+    background-color: rgb(136, 223, 136);
+}
+
+.yellow {
+    background-color: rgb(233, 233, 144);
+}
+.tamano{
+    min-height: 50px;
+    min-width: 100px;
+}
+
+.preview-box-carousel {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 600px; 
+    max-width: 95%;
+}
+
+.contenedor-alineacion{
+    height: 100px;
+    width: 600px;
+}
